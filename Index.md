@@ -13,4 +13,5 @@ All solved problems organized by pattern/category.
 - [Container With Most Water](./LeetCode/Medium/Container%20With%20Most%20Water) - *Medium*
 
 ## Uncategorized
+- [Count and Say](./LeetCode/Medium/Count%20and%20Say) - *Medium*
 - [EXACTKMOVES](./CodeChef/Unknown/EXACTKMOVES) - *Unknown*
