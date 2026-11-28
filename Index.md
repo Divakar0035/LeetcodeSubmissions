@@ -13,5 +13,6 @@ All solved problems organized by pattern/category.
 - [Container With Most Water](./LeetCode/Medium/Container%20With%20Most%20Water) - *Medium*
 
 ## Uncategorized
+- [String to Integer (atoi)](./LeetCode/Medium/String%20to%20Integer%20atoi) - *Medium*
 - [Count and Say](./LeetCode/Medium/Count%20and%20Say) - *Medium*
 - [EXACTKMOVES](./CodeChef/Unknown/EXACTKMOVES) - *Unknown*
