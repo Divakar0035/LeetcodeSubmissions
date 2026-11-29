@@ -16,3 +16,6 @@ All solved problems organized by pattern/category.
 - [String to Integer (atoi)](./LeetCode/Medium/String%20to%20Integer%20atoi) - *Medium*
 - [Count and Say](./LeetCode/Medium/Count%20and%20Say) - *Medium*
 - [EXACTKMOVES](./CodeChef/Unknown/EXACTKMOVES) - *Unknown*
+
+## Maths
+- [Factorial Trailing Zeroes](./LeetCode/Medium/Factorial%20Trailing%20Zeroes) - *Medium*
