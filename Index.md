@@ -18,4 +18,5 @@ All solved problems organized by pattern/category.
 - [EXACTKMOVES](./CodeChef/Unknown/EXACTKMOVES) - *Unknown*
 
 ## Maths
+- [Perfect Squares](./LeetCode/Medium/Perfect%20Squares) - *Medium*
 - [Factorial Trailing Zeroes](./LeetCode/Medium/Factorial%20Trailing%20Zeroes) - *Medium*
