@@ -18,6 +18,7 @@ All solved problems organized by pattern/category.
 - [EXACTKMOVES](./CodeChef/Unknown/EXACTKMOVES) - *Unknown*
 
 ## Maths
+- [Rectangle Area](./LeetCode/Medium/Rectangle%20Area) - *Medium*
 - [Permutation Sequence](./LeetCode/Hard/Permutation%20Sequence) - *Hard*
 - [Add Binary](./LeetCode/Medium/Add%20Binary) - *Medium*
 - [Perfect Squares](./LeetCode/Medium/Perfect%20Squares) - *Medium*
