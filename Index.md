@@ -25,3 +25,6 @@ All solved problems organized by pattern/category.
 - [Add Binary](./LeetCode/Medium/Add%20Binary) - *Medium*
 - [Perfect Squares](./LeetCode/Medium/Perfect%20Squares) - *Medium*
 - [Factorial Trailing Zeroes](./LeetCode/Medium/Factorial%20Trailing%20Zeroes) - *Medium*
+
+## Dynamic Programming
+- [Can I Win](./LeetCode/Medium/Can%20I%20Win) - *Medium*
