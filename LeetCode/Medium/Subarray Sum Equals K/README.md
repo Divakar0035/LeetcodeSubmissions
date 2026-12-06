@@ -8,8 +8,8 @@
 | **Solved On** | December 6, 2026 |
 | **Tags** | Array, Hash Table, Prefix Sum |
 | **Link** | [View Problem](https://leetcode.com/problems/subarray-sum-equals-k/) |
-| **Runtime** | 2015 ms |
-| **Memory** | 35.8 MB |
+| **Runtime** | 2125 ms |
+| **Memory** | 35.9 MB |
 
 ## Problem Description
 
