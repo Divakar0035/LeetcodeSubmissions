@@ -20,6 +20,7 @@ All solved problems organized by pattern/category.
 - [EXACTKMOVES](./CodeChef/Unknown/EXACTKMOVES) - *Unknown*
 
 ## Maths
+- [Fibonacci Number](./LeetCode/Easy/Fibonacci%20Number) - *Easy*
 - [Count Numbers with Unique Digits](./LeetCode/Medium/Count%20Numbers%20with%20Unique%20Digits) - *Medium*
 - [Plus One](./LeetCode/Easy/Plus%20One) - *Easy*
 - [Subarray Sum Equals K](./LeetCode/Medium/Subarray%20Sum%20Equals%20K) - *Medium*
