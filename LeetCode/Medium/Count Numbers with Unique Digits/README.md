@@ -9,11 +9,7 @@
 | **Tags** | Math, Dynamic Programming, Backtracking |
 | **Link** | [View Problem](https://leetcode.com/problems/count-numbers-with-unique-digits/) |
 | **Runtime** | 0 ms |
-| **Memory** | 7.7 MB |
-
-## Approach
-
-super
+| **Memory** | 8 MB |
 
 ## Problem Description
 
