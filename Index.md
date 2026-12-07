@@ -19,6 +19,7 @@ All solved problems organized by pattern/category.
 - [EXACTKMOVES](./CodeChef/Unknown/EXACTKMOVES) - *Unknown*
 
 ## Maths
+- [Plus One](./LeetCode/Easy/Plus%20One) - *Easy*
 - [Subarray Sum Equals K](./LeetCode/Medium/Subarray%20Sum%20Equals%20K) - *Medium*
 - [Rectangle Area](./LeetCode/Medium/Rectangle%20Area) - *Medium*
 - [Permutation Sequence](./LeetCode/Hard/Permutation%20Sequence) - *Hard*
