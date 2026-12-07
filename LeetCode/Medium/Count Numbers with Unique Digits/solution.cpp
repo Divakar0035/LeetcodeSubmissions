@@ -1,32 +1,16 @@
-
 class Solution {
 public:
     int countNumbersWithUniqueDigits(int n) {
-        int size = pow(10, n);
-        int count = 0;
+        if(n == 0) return 1;
 
-        for(int i = 0; i < size; i++) {
-            int num = i;
-            bool duplicate = false;
-            bool seen[10] = {false};
+        int ans = 10;
+        int curr = 9;
 
-            while(num > 0) {
-                int digit = num % 10;
-
-                if(seen[digit]) {
-                    duplicate = true;
-                    break;
-                }
-
-                seen[digit] = true;
-                num /= 10;
-            }
-
-            if(!duplicate) {
-                count++;
-            }
+        for(int i = 2; i <= n && i <= 10; i++) {
+            curr *= (11 - i);
+            ans += curr;
         }
 
-        return count;
+        return ans;
     }
 };
