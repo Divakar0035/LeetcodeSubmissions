@@ -7,6 +7,7 @@ All solved problems organized by pattern/category.
 - [Add Two Numbers](./LeetCode/Medium/Add%20Two%20Numbers) - *Medium*
 
 ## Arrays & Hashing
+- [Codeforces Problem](./Codeforces/Unknown/Codeforces%20Problem) - *Unknown*
 - [Reverse String](./LeetCode/Easy/Reverse%20String) - *Easy*
 - [Matrix Block Sum](./LeetCode/Medium/Matrix%20Block%20Sum) - *Medium*
 - [Trapping Rain Water](./LeetCode/Hard/Trapping%20Rain%20Water) - *Hard*
