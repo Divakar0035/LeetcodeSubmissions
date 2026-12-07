@@ -8,8 +8,12 @@
 | **Solved On** | December 7, 2026 |
 | **Tags** | Math, Dynamic Programming, Backtracking |
 | **Link** | [View Problem](https://leetcode.com/problems/count-numbers-with-unique-digits/) |
-| **Runtime** | 2003 ms |
-| **Memory** | 8 MB |
+| **Runtime** | 0 ms |
+| **Memory** | 7.7 MB |
+
+## Approach
+
+super
 
 ## Problem Description
 
