@@ -7,6 +7,7 @@ All solved problems organized by pattern/category.
 - [Add Two Numbers](./LeetCode/Medium/Add%20Two%20Numbers) - *Medium*
 
 ## Arrays & Hashing
+- [Combination Sum II](./LeetCode/Medium/Combination%20Sum%20II) - *Medium*
 - [Combination Sum](./LeetCode/Medium/Combination%20Sum) - *Medium*
 - [Subsets](./LeetCode/Medium/Subsets) - *Medium*
 - [Codeforces Problem](./Codeforces/Unknown/Codeforces%20Problem) - *Unknown*
