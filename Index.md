@@ -21,6 +21,7 @@ All solved problems organized by pattern/category.
 - [EXACTKMOVES](./CodeChef/Unknown/EXACTKMOVES) - *Unknown*
 
 ## Maths
+- [Count Primes](./LeetCode/Medium/Count%20Primes) - *Medium*
 - [Fibonacci Number](./LeetCode/Easy/Fibonacci%20Number) - *Easy*
 - [Count Numbers with Unique Digits](./LeetCode/Medium/Count%20Numbers%20with%20Unique%20Digits) - *Medium*
 - [Plus One](./LeetCode/Easy/Plus%20One) - *Easy*
