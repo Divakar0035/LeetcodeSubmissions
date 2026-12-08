@@ -34,3 +34,6 @@ All solved problems organized by pattern/category.
 
 ## Dynamic Programming
 - [Can I Win](./LeetCode/Medium/Can%20I%20Win) - *Medium*
+
+## Heap / Priority Queue
+- [Ugly Number II](./LeetCode/Medium/Ugly%20Number%20II) - *Medium*
