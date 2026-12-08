@@ -8,8 +8,8 @@
 | **Solved On** | December 8, 2026 |
 | **Tags** | Array, Backtracking |
 | **Link** | [View Problem](https://leetcode.com/problems/combination-sum/) |
-| **Runtime** | 62 ms |
-| **Memory** | 45.2 MB |
+| **Runtime** | 1 ms |
+| **Memory** | 14 MB |
 
 ## Problem Description
 
