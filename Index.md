@@ -24,6 +24,7 @@ All solved problems organized by pattern/category.
 - [EXACTKMOVES](./CodeChef/Unknown/EXACTKMOVES) - *Unknown*
 
 ## Maths
+- [Frog Jump II](./LeetCode/Medium/Frog%20Jump%20II) - *Medium*
 - [Number of Subsequences That Satisfy the Given Sum Condition](./LeetCode/Medium/Number%20of%20Subsequences%20That%20Satisfy%20the%20Given%20Sum%20Condition) - *Medium*
 - [Count Primes](./LeetCode/Medium/Count%20Primes) - *Medium*
 - [Fibonacci Number](./LeetCode/Easy/Fibonacci%20Number) - *Easy*
