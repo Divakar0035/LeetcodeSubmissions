@@ -37,6 +37,7 @@ All solved problems organized by pattern/category.
 - [Factorial Trailing Zeroes](./LeetCode/Medium/Factorial%20Trailing%20Zeroes) - *Medium*
 
 ## Dynamic Programming
+- [Climbing Stairs](./LeetCode/Easy/Climbing%20Stairs) - *Easy*
 - [Can I Win](./LeetCode/Medium/Can%20I%20Win) - *Medium*
 
 ## Heap / Priority Queue
