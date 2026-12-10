@@ -7,6 +7,7 @@ All solved problems organized by pattern/category.
 - [Add Two Numbers](./LeetCode/Medium/Add%20Two%20Numbers) - *Medium*
 
 ## Arrays & Hashing
+- [Find Pivot Index](./LeetCode/Easy/Find%20Pivot%20Index) - *Easy*
 - [Combination Sum II](./LeetCode/Medium/Combination%20Sum%20II) - *Medium*
 - [Combination Sum](./LeetCode/Medium/Combination%20Sum) - *Medium*
 - [Subsets](./LeetCode/Medium/Subsets) - *Medium*
