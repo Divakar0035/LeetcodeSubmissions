@@ -39,6 +39,7 @@ All solved problems organized by pattern/category.
 - [Factorial Trailing Zeroes](./LeetCode/Medium/Factorial%20Trailing%20Zeroes) - *Medium*
 
 ## Dynamic Programming
+- [House Robber](./LeetCode/Medium/House%20Robber) - *Medium*
 - [N-th Tribonacci Number](./LeetCode/Easy/N-th%20Tribonacci%20Number) - *Easy*
 - [Climbing Stairs](./LeetCode/Easy/Climbing%20Stairs) - *Easy*
 - [Can I Win](./LeetCode/Medium/Can%20I%20Win) - *Medium*
