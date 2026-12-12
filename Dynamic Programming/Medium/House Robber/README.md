@@ -9,7 +9,7 @@
 | **Tags** | Array, Dynamic Programming |
 | **Link** | [View Problem](https://leetcode.com/problems/house-robber/) |
 | **Runtime** | 1 ms |
-| **Memory** | 10.8 MB |
+| **Memory** | 10.5 MB |
 
 ## Problem Description
 
