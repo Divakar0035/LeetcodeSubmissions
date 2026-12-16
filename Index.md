@@ -17,6 +17,7 @@ All solved problems organized by pattern/category.
 - [Trapping Rain Water](./LeetCode/Hard/Trapping%20Rain%20Water) - *Hard*
 
 ## Two Pointers
+- [Longest Non-Decreasing Subarray After Replacing at Most One Element](./LeetCode/Medium/Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element) - *Medium*
 - [Container With Most Water](./LeetCode/Medium/Container%20With%20Most%20Water) - *Medium*
 
 ## Uncategorized
