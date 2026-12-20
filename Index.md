@@ -40,6 +40,7 @@ All solved problems organized by pattern/category.
 - [Factorial Trailing Zeroes](./LeetCode/Medium/Factorial%20Trailing%20Zeroes) - *Medium*
 
 ## Dynamic Programming
+- [Arithmetic Slices II - Subsequence](./LeetCode/Hard/Arithmetic%20Slices%20II%20-%20Subsequence) - *Hard*
 - [House Robber II](./LeetCode/Medium/House%20Robber%20II) - *Medium*
 - [House Robber](./LeetCode/Medium/House%20Robber) - *Medium*
 - [N-th Tribonacci Number](./LeetCode/Easy/N-th%20Tribonacci%20Number) - *Easy*
